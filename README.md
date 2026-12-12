@@ -20,7 +20,7 @@ while(alive) {
 
 🪄 Logic + Creativity make each other whole
 
-👩🏻‍🏭 Currently creating content {it's challenging but fun too!}
+👩🏻‍🏭 Currently working on new projects and learning technologies
 
 👩🏻‍💻 Tech Stack
 ---
